@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fbf5f0">
+<title>내일은 누나를 만나는 날 🌷</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&family=Nanum+Pen+Script&display=swap');
+:root{--cream:#fbf5ef;--pink:#e9b9bd;--rose:#b86f7d;--lav:#dcd4e9;--gold:#c5a46d;--ink:#55464a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:'Gowun Dodum',sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.25;background-image:radial-gradient(#c5a46d 0.6px,transparent .6px);background-size:19px 19px;z-index:0}
+main{position:relative;z-index:1}
+.screen{min-height:100svh;padding:34px 22px;display:flex;align-items:center;justify-content:center;position:relative}
+.panel{width:min(100%,680px);text-align:center;padding:clamp(30px,7vw,66px) clamp(22px,7vw,62px);border:1px solid rgba(197,164,109,.35);border-radius:28px;background:rgba(255,252,249,.78);box-shadow:0 20px 70px rgba(115,82,83,.08);backdrop-filter:blur(8px);position:relative;overflow:hidden}
+.panel:before,.panel:after{content:"✿";position:absolute;color:rgba(197,164,109,.35);font-size:28px}
+.panel:before{top:18px;left:22px}.panel:after{bottom:18px;right:22px}
+.eyebrow{font-size:12px;letter-spacing:.22em;color:var(--gold);margin-bottom:22px}
+h1,h2,p{margin-top:0}
+h1,h2{font-family:'Gowun Batang',serif;font-weight:400;line-height:1.55}
+h1{font-size:clamp(29px,7vw,48px);margin-bottom:14px}
+h2{font-size:clamp(25px,5.8vw,38px);margin-bottom:25px}
+p{font-size:clamp(15px,3.8vw,17px);line-height:2;word-break:keep-all}
+.hand{font-family:'Nanum Pen Script',cursive;color:var(--rose);font-size:clamp(27px,6vw,38px)}
+.flower{font-size:30px;margin:0 0 22px;display:block;animation:sway 4s ease-in-out infinite;transform-origin:50% 90%}
+button{border:0;cursor:pointer;font:inherit}
+.primary{margin-top:22px;padding:14px 34px;border-radius:99px;color:white;background:linear-gradient(120deg,#c88991,#b77e91);box-shadow:0 8px 22px rgba(184,111,125,.22);transition:transform .25s,box-shadow .25s}
+.primary:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(184,111,125,.3)}
+.primary:active{transform:scale(.97)}
+.quote{display:inline-block;margin:10px 0 22px;padding:13px 23px;border-radius:16px;background:linear-gradient(120deg,#f8e8e6,#eee8f4);color:#986a78;font-family:'Gowun Batang',serif;font-size:clamp(20px,5vw,28px);box-shadow:inset 0 0 0 1px rgba(197,164,109,.18)}
+.message{max-width:510px;margin:0 auto}
+.divider{width:54px;height:1px;background:var(--gold);margin:27px auto;opacity:.7}
+.hidden-note{display:none;margin:25px auto 0;padding:22px 18px;max-width:490px;border-radius:18px;background:#f7edf0;border:1px solid #ecd7da;animation:reveal .7s ease both}
+.hidden-note.show{display:block}
+.hidden-note p{margin:0;color:#805c67}
+.final{background:linear-gradient(145deg,rgba(250,239,235,.6),rgba(232,225,241,.5))}
+.final h2{font-size:clamp(28px,6vw,44px)}
+.small{font-size:12px;letter-spacing:.08em;color:#a58e8d;margin-top:28px}
+.floating{position:fixed;bottom:-30px;z-index:0;pointer-events:none;animation:floatUp linear forwards;opacity:.65}
+.sparkle{position:absolute;color:var(--gold);animation:twinkle 3s ease-in-out infinite}
+#opening{background:radial-gradient(ellipse at 50% 30%,#fffaf7 0%,#f8eee9 58%,#eee9f3 100%)}
+#story{background:linear-gradient(180deg,#f9f0eb,#f5eff4)}
+#note{background:linear-gradient(180deg,#f5eff4,#fbf5ef)}
+@keyframes floatUp{to{transform:translateY(-115vh) rotate(25deg);opacity:0}}
+@keyframes sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
+@keyframes twinkle{0%,100%{opacity:.25;transform:scale(.8)}50%{opacity:1;transform:scale(1.2)}}
+@keyframes reveal{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<section class="screen" id="opening">
+  <span class="sparkle" style="top:16%;left:17%">✧</span><span class="sparkle" style="top:25%;right:16%;animation-delay:1s">✦</span>
+  <div class="panel">
+    <span class="flower">🌷</span>
+    <div class="eyebrow">A LITTLE NOTE FOR YOU</div>
+    <p class="hand">누나에게 작은 선물 💌</p>
+    <h1>내일은 누나를<br>만나는 날</h1>
+    <p style="color:#9b8588">작은 설렘을 담아 준비했어요.</p>
+    <button class="primary" onclick="openGift()">열어보기 <span aria-hidden="true">♡</span></button>
+  </div>
+</section>
+
+<section class="screen" id="story">
+  <div class="panel">
+    <span class="flower">🌼</span>
+    <div class="eyebrow">A LITTLE MOMENT</div>
+    <h2>오늘 누나가 해준 말이<br>계속 생각났어요.</h2>
+    <div class="quote">“낼 일찍 와~~ ㅋㅋ”</div>
+    <p class="message">내일은 평소보다 조금 더 빨리<br>누나를 볼 수 있겠네요.</p>
+    <div class="divider"></div>
+    <p class="message">매일 만날 수 있는 건 아니지만,<br>
+    함께하는 짧은 순간들도 저에게는 소중해요.<br>
+    내일도 바쁜 하루겠지만,<br>
+    서로 마주 보고 웃을 수 있는 순간이 있으면 좋겠어요.</p>
+    <button class="primary" onclick="document.getElementById('note').scrollIntoView({behavior:'smooth'})">다음 이야기 <span aria-hidden="true">→</span></button>
+  </div>
+</section>
+
+<section class="screen" id="note">
+  <div class="panel">
+    <span class="flower">💐</span>
+    <div class="eyebrow">JUST FOR YOU</div>
+    <h2>누나에게 전하고 싶은 말</h2>
+    <p>짧은 메시지 하나를 더 준비했어요.</p>
+    <button class="primary" id="revealBtn" onclick="revealNote()">누나를 위한 메시지 보기 ❤️</button>
+    <div class="hidden-note" id="hiddenNote" aria-live="polite">
+      <p>누나~ 내일도 예쁜 미소 잊지 말고,<br>
+      우리 기분 좋게 만나요.<br>
+      오늘도 좋은 밤 보내고 푹 쉬어요. 😊</p>
+    </div>
+    <div class="divider"></div>
+    <p class="hand">오늘 밤도 포근하게, 좋은 꿈 꿔요.</p>
+  </div>
+</section>
+
+<section class="screen final" id="final">
+  <div class="panel">
+    <span class="flower">✨</span>
+    <div class="eyebrow">UNTIL TOMORROW</div>
+    <h2>See you tomorrow,<br>누나 ❤️</h2>
+    <p>내일은 오늘보다 더 행복한 하루가 되길.</p>
+    <div class="divider"></div>
+    <p class="hand">내일 만나요. 🌷</p>
+    <p class="small">MADE WITH A LITTLE WARMTH ♡</p>
+    <button class="primary" onclick="window.scrollTo({top:0,behavior:'smooth'})">처음으로 돌아가기 ↑</button>
+  </div>
+</section>
+</main>
+<script>
+function openGift(){
+  document.getElementById('story').scrollIntoView({behavior:'smooth'});
+  for(let i=0;i<12;i++) setTimeout(makeFloat,i*90);
+}
+function revealNote(){
+  const note=document.getElementById('hiddenNote');
+  const btn=document.getElementById('revealBtn');
+  note.classList.add('show');
+  btn.textContent='마음을 전했어요 ❤️';
+  btn.disabled=true;
+  btn.style.opacity='.75';
+  for(let i=0;i<18;i++) setTimeout(makeFloat,i*65);
+}
+function makeFloat(){
+  const el=document.createElement('span');
+  const symbols=['♡','✿','♥','✧'];
+  el.className='floating';
+  el.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+  el.style.left=(Math.random()*94+3)+'vw';
+  el.style.fontSize=(13+Math.random()*15)+'px';
+  el.style.color=['#c88991','#c5a46d','#b9a8cf'][Math.floor(Math.random()*3)];
+  el.style.animationDuration=(4+Math.random()*3)+'s';
+  document.body.appendChild(el);
+  setTimeout(()=>el.remove(),7500);
+}
+setInterval(()=>{if(Math.random()>.45)makeFloat()},1800);
+</script>
+</body>
+</html>
